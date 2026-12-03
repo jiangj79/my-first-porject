@@ -1,2 +1,2 @@
-# my-first-porject
+# my-first-project
 我的第一个GitHub仓库
